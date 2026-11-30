@@ -1,0 +1,58 @@
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+form {
+    background-color: white;
+    width: 350px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+.gender {
+    text-align: left;
+    margin-top: 10px;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: blue;
+}
+
+#message {
+    color: green;
+    font-weight: bold;
+}
